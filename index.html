@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>☀️ Bright Notes</h1>
+            <button id="add-btn" class="add-btn">
+                <span>+</span> 새 메모
+            </button>
+        </header>
+        
+        <main id="memo-container" class="memo-container">
+            <!-- Memos will be added here -->
+            <div class="memo-card" style="--rotation: -2deg; background-color: #fff9c4;">
+                <div class="memo-content">
+                    오늘 할 일: <br>
+                    - 빨래하기 🧺 <br>
+                    - 식물 물주기 🌿 <br>
+                    - 책 읽기 📖
+                </div>
+                <div class="memo-footer">
+                    <span class="date">2023. 12. 23</span>
+                </div>
+            </div>
+             <div class="memo-card" style="--rotation: 1deg; background-color: #e1bee7;">
+                <div class="memo-content">
+                    아이디어: <br>
+                    밝은 분위기의 앱 디자인! <br>
+                    파스텔 톤을 많이 사용하자. 🎨
+                </div>
+                <div class="memo-footer">
+                    <span class="date">2023. 12. 23</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Add Memo Modal -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>새 메모 작성</h2>
+            <textarea id="memo-input" placeholder="어떤 생각이 드시나요?"></textarea>
+            <div class="color-picker">
+                <div class="color-option selected" data-color="#fff9c4" style="background-color: #fff9c4;"></div>
+                <div class="color-option" data-color="#ffcc80" style="background-color: #ffcc80;"></div>
+                <div class="color-option" data-color="#b2ebf2" style="background-color: #b2ebf2;"></div>
+                <div class="color-option" data-color="#f8bbd0" style="background-color: #f8bbd0;"></div>
+                <div class="color-option" data-color="#dcedc8" style="background-color: #dcedc8;"></div>
+            </div>
+            <div class="modal-actions">
+                <button id="cancel-btn" class="btn secondary">취소</button>
+                <button id="save-btn" class="btn primary">저장</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
